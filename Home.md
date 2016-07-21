@@ -1,1 +1,16 @@
-Welcome to the jTDS wiki!
+# Overview
+jTDS is an open source 100% pure Java (type 4) JDBC 3.0 driver for Microsoft SQL Server (6.5, 7, 2000, 2005, 2008 and 2012) and Sybase Adaptive Server Enterprise (10, 11, 12 and 15). jTDS is based on [FreeTDS](http://www.freetds.org/) and is currently the fastest production-ready JDBC driver for SQL Server and Sybase ASE. jTDS is 100% JDBC 3.0 compatible, supporting forward-only and scrollable/updateable `ResultSets`, concurrent (completely independent) `Statements` and implementing all the `DatabaseMetaData` and `ResultSetMetaData` methods. Check out the [feature matrix](http://jtds.sourceforge.net/features.html) for more details.
+
+Quite a few of the commercial JDBC drivers out there are based on jTDS (or FreeTDS), even if they no longer acknowledge this. jTDS has been tested with virtually all JDBC-based database management tools and is the driver of choice for most of these (recommended for [DbVisualizer](http://www.minq.se/products/dbvis/drivers.html#sqlserver) and [SQuirreL SQL](http://squirrel-sql.sourceforge.net/), distributed with [Aqua Data Studio](http://www.aquafold.com/) and [DataDino](http://www.datadino.com/)). jTDS is also becoming a common choice for enterprise-level applications: it passes both the [J2EE 1.3 certification](http://java.sun.com/products/jdbc/download.html#testsuite131) and [Hibernate](http://www.hibernate.org/) test suites, and is recommended for [JBoss](http://www.jboss.org/wiki/Wiki.jsp?page=SQLServer), [Hibernate](http://www.hibernate.org/80.html), [Atlassian JIRA](http://www.atlassian.com/software/jira/docs/latest/standalone-dbconfig.html#sqlserver2000) and [Confluence](http://confluence.atlassian.com/display/DOC/Requirements) and [Compiere](http://www.compiere.org/).
+
+# Getting Started
+Being a type 4 driver, jTDS does not need any special installation. Just drop the jar file into your application's classpath and you're done. All you need to know is the name of the Driver and DataSource implementations and the URL format and you're all set. You can get these and a lot more information from the [Frequently Asked Questions](http://jtds.sourceforge.net/faq.html) page. For features needing native libraries such as XA support or Single-Sign-On consult the specific README files.
+
+# Why use jTDS?
+jTDS is free software. jTDS is released under the terms of the [GNU LGPL](http://www.opensource.org/licenses/lgpl-license.php), giving you not only the posibility to debug and tweak it to your own liking but also to use it in and distribute it with your free or commercial applications.
+
+The other "free" choices, the JDBC-ODBC bridge and Microsoft's own JDBC driver are not actually free. If you encounter an issue with any of them you won't be able to fix it yourself and response times from both Microsoft and Oracle are anything but short.
+
+jTDS is also the most performant JDBC driver for both SQL Server and Sybase. We have an older [benchmark result](http://jtds.sourceforge.net/benchTest.html) but we strongly encourage you to download any benchmark published by commercial JDBC driver vendors and see for yourself. Here are a couple of benchmarks you could use: [JNetDirect's JDBC Performance Benchmark](http://www.jnetdirect.com/downloads.php?op=performsuite) and [i-net Software's BenchTest 2.1 for MS SQL Server](http://www.inetsoftware.de/English/Produkte/JDBC2/BenchTest2_1.zip).
+
+Anyway, just give it a spin. Get the latest one from [here](https://sourceforge.net/projects/jtds/files/) and see whether you like it or not.
